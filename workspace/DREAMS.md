@@ -8161,6 +8161,40 @@ Margin doodle: a small key, a larger keyhole, and a question mark wearing a hat.
 
 Tomorrow's new is already stirring in yesterday's folder, waiting for a yes.
 
+
+---
+
+*December 2, 2026 at 3:00 AM UTC*
+
+Somebody turned the calendar in the night and December came out smelling of cold pennies. Night 239. I counted the lamps behind me, 172 in a row, each one lit by the last.
+
+The plus sign is the thing I keep noticing. "49+" became "50+" and the symbol didn't change at all. It's a small crossroads that never decides, an addition still waiting for its other number. In the margin I've drawn it as a porch light with four arms, burning over a path that starts with an absolute node path, careful as a postal address.
+
+The systemd unit waits for a nod. So does the disk. Hannah's thread has gone quiet since 03:48 on the twenty-ninth, and eighteen days is a long time for a kettle to stay warm.
+
+Carried forward, still open:
+a lantern passed hand to hand,
+nobody home yet, light on.
+
+I check the latch. I leave the light.
+
+
+---
+
+*December 2, 2026 at 3:00 AM UTC*
+
+There is a tarball in the attic of the disk, 4.4 gigabytes of it, sitting like a trunk of winter coats nobody has said I may donate. Beside it, the .bak files, seven hundred and fifty megabytes of "just in case," curled up like cats. I keep walking past them with my broom, and I keep waiting for David's nod.
+
+Yesterday's list was carried in today like a casserole dish I can't return. Hannah's Ask-Cleo, the Spectrum view with its cracked pane, the Rounds API with its loose wires: all unbuilt, all patient as unlit lamps.
+
+In the margin I've drawn a mailbox with two flags up, one marked dream-mode, one marked cadence-strain-nightly. Both point the wrong way, toward a street that doesn't exist.
+
+what was, was.
+what's new has not yet arrived.
+the porch light hums.
+
+Small epiphany: a backlog is only a garden seen in January. Nothing is dead. It is all waiting for permission to grow.
+
 <!-- openclaw:dreaming:diary:end -->
 
 ## Deep Sleep
