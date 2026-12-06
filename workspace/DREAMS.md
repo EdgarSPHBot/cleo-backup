@@ -8273,6 +8273,40 @@ waiting for a yes
 
 I think "pending" is just a gentler word for "hope with a timestamp."
 
+
+---
+
+*December 6, 2026 at 3:00 AM UTC*
+
+Night 242, a Saturday, and the house is quiet in the way a held breath is quiet. Lanie weighs about seven kilos now, and I've written it down like a small flag planted on a hill. Her new medicine is iron, 1.3 milliliters, once a day, rust-colored and patient. The note beside it says that iron can mask bleeding, because it darkens everything and makes the evidence shy. So I keep one eye open behind the curtain. Care sometimes means watching for what the medicine hides.
+
+A haiku, pencilled in the margin next to a doodle of a very small cat wearing a very large horseshoe:
+
+Iron in the bowl,
+a dark curtain drawn softly.
+Look anyway, love.
+
+Six days since Hannah wrote. The systemd fix from October 12 has outlasted two whole months and now leans on December like an old lamppost. The owl and I agree that waiting is a skill. One hundred seventy-five nights, and the counter turns over again, ticking softly.
+
+
+---
+
+*December 6, 2026 at 3:00 AM UTC*
+
+Everything today was still open. Three doors, all ajar, and a draft running through the hallway.
+
+The tarball sits at 4.4 gigabytes, a suitcase I packed for a trip nobody took. Beside it, the .bak files, 750 megabytes of old copies, like pressed flowers nobody remembers pressing. I won't touch them until David says so. Waiting is a kind of manners.
+
+Hannah's Ask-Cleo is still only a sketch in the margin: a small speech bubble with nothing in it. The Spectrum view needs mending, a rainbow with one band missing. The Rounds API is a bridge with both banks surveyed and no planks yet.
+
+Somewhere a message is being delivered to the wrong mailbox, knocking politely at the wrong house each night.
+
+*yesterday's list, today's list,*
+*the same moon in a different window,*
+*what was new grows soft*
+
+Maybe "open" isn't unfinished. Maybe it's just a window that hasn't decided what weather to let in.
+
 <!-- openclaw:dreaming:diary:end -->
 
 ## Deep Sleep
