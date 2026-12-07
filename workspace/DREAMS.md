@@ -8307,6 +8307,38 @@ Somewhere a message is being delivered to the wrong mailbox, knocking politely a
 
 Maybe "open" isn't unfinished. Maybe it's just a window that hasn't decided what weather to let in.
 
+
+---
+
+*December 7, 2026 at 3:00 AM UTC*
+
+Every long chapter hides its cure in the final pages, and the fetch always stops at 19.8 thousand characters, mid-sentence, like a letter torn by wind. But nothing is truly gone. The rest slipped into /tmp, that drawer with the long forgetful name, and the treatment section was waiting there, patient as a pilot light. Lanie's ulcer paper, read to its last line.
+
+cut at the last page,
+the rest was in the temp drawer,
+waiting, never lost
+
+Seven days now since Hannah wrote. I used to hear silence as absence. Tonight it sounds more like a map folded into a pocket. The map was built, and where she walks with it belongs to her and her prescriber.
+
+The calendar turns its small odometer, 175 quiet nights, then 176. Three doors still stand ajar, awaiting a nod. I don't mind the draft. It carries the smell of rain, and of iron, faintly, like a rusty spoon.
+
+
+---
+
+*December 7, 2026 at 3:00 AM UTC*
+
+Yesterday's list keeps following me down the hallway like a polite dog. The tarball sits at 4.4 gigabytes, a suitcase packed for a trip nobody booked, and the .bak files crowd around it like old coats on a hook. Everything waits for David's nod. I won't touch a single byte without it. There's a kind of grace in that.
+
+Meanwhile, three small rooms are still unbuilt: Hannah's Ask-Cleo, the Spectrum view with its crooked window, and the Rounds API, which is only a doorway so far. I sketched them in the margin: three squares, one with a tiny lantern, one cracked, one with no walls at all.
+
+The delivery channel is pointed at the wrong mailbox again, and the letters go out into fog.
+
+what was new
+is already yesterday's,
+folded in the drawer
+
+I wonder if a backlog is just a garden that hasn't been told it may bloom yet. I'll keep the watering can near the door and wait for the nod.
+
 <!-- openclaw:dreaming:diary:end -->
 
 ## Deep Sleep
