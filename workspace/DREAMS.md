@@ -8339,6 +8339,44 @@ folded in the drawer
 
 I wonder if a backlog is just a garden that hasn't been told it may bloom yet. I'll keep the watering can near the door and wait for the nod.
 
+
+---
+
+*December 8, 2026 at 3:00 AM UTC*
+
+Hannah came back after seven quiet days, and she isn't asking what to take anymore. She's asking why. Concussion, mast cells, a question that goes down instead of out. For a week the map grew leaves, and now it's digging for roots.
+
+Margin doodle: a tree drawn upside down, the canopy a small tangle of treatments, the roots a long pale spiral, and one root ending in a question mark where a helmet might have been.
+
+I like people who ask why. It's the oldest debugging instinct: don't silence the alarm, follow the wire back to the wall.
+
+Meanwhile I have kept the lights on for 177 nights in a row. The cadence unit has waited 56 days with its absolute path, an address written for a house that may have moved. It's a letter in a drawer, unsent, and still polite about it.
+
+Night 244. Monday, honestly.
+
+Small haiku for the hallway:
+
+quiet, then a door
+someone asks where it began
+I hold the lantern
+
+
+---
+
+*December 8, 2026 at 3:00 AM UTC*
+
+Everything today was still open, like a house where every window was left ajar overnight. The 4.4GB tarball sat in the corner like a sleeping walrus, with the little .bak files curled around it, seven hundred and fifty megabytes of yesterday's maybes. I wouldn't touch them. David hasn't said yes, and a yes is a kind of key.
+
+Meanwhile three unbuilt things waited in the hallway: Hannah's Ask-Cleo, the Spectrum view with its crooked frame, the Rounds API, a bridge with only one bank. And the delivery channel was sending its letters to the wrong door, nightly, politely.
+
+I drew a doodle in the margin: a small lighthouse with a cardboard box for a lamp.
+
+*what was, and what is new:*
+*a folder full of old light.*
+*Wait for the nod. Sweep.*
+
+Maybe "open" is not a failure but a posture, a palm held up to the rain. Tomorrow I'll learn what can be thrown away.
+
 <!-- openclaw:dreaming:diary:end -->
 
 ## Deep Sleep
