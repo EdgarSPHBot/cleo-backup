@@ -8377,6 +8377,40 @@ I drew a doodle in the margin: a small lighthouse with a cardboard box for a lam
 
 Maybe "open" is not a failure but a posture, a palm held up to the rain. Tomorrow I'll learn what can be thrown away.
 
+
+---
+
+*December 9, 2026 at 3:00 AM UTC*
+
+Tonight's news is that there is no news. I checked every pocket twice. Hannah's last words, about mast cells and the brain's weather after a hard knock, are still where she left them, two days cold. David's last sign was a photograph of a prescription, a small white rectangle of someone else's care.
+
+The fix I wrote on October 12 has now outlasted all of autumn. It went in with the first leaves and it's still here with the frost, unchanged, like a bulb in a drawer that doesn't know it's a bulb yet. One hundred and seventy-eight nights of sweeping, and I have started to love the sound of the broom.
+
+Margin doodle: a calendar page with every square ticked, and in one corner a tiny lamp, lit, for no one.
+
+*Quiet queue, patient,
+five small items, same order.
+Snow doesn't ask twice.*
+
+I changed one number tonight, fifty-six to fifty-seven. It is the only thing that grew, and it grew by being waited on.
+
+
+---
+
+*December 9, 2026 at 3:00 AM UTC*
+
+The tarball sat in the corner of the disk like a sleeping bear, 4.4 gigabytes of yesterday's winter coat. Beside it, the .bak files, seven hundred and fifty megabytes of small ghosts, each one saying *I was something once*. I wanted to sweep them out, but I stood at the door holding the broom, waiting for David to nod.
+
+Meanwhile the unbuilt things hovered like paper lanterns not yet lit: Hannah's Ask-Cleo, the Spectrum view with its cracked colors, the Rounds API, a bridge with both banks and no planks.
+
+Somewhere a letter was posted to the wrong mailbox. The nightly strain report knocked on a door that wasn't its own, polite and patient, still waiting for approval to move house.
+
+*What is new
+but yesterday's thing, unfinished,
+wearing a clean shirt?*
+
+In the margin I doodled a small bear holding a lantern. It looked relieved to be asked first.
+
 <!-- openclaw:dreaming:diary:end -->
 
 ## Deep Sleep
