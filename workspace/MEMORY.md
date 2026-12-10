@@ -186,14 +186,14 @@ Daily backups push successfully (`~/src/cleo-backup` -> `EdgarSPHBot/cleo-backup
 Question form in Cadence → `POST /api/ask` → MongoDB `questions` → SSE push. Uses WHOOP/Visible/check-in context. Architecture discussed; pending build.
 
 ### Cadence pm2 / Systemd Unit (pending David — CRITICAL)
-**Three outages:** Sep 30 (~30h), Oct 6, ~Oct 8 (3.5 days down, caught Oct 12 02:41 UTC by David). Pattern: every OpenClaw upgrade kills pm2 silently. Always restore with `setsid nohup pm2 resurrect`. **Better fix (no sudo):** fix ExecStart in `~/.config/systemd/user/cadence-server.service` — change bare `node` to absolute path (`/home2/cleo/.nvm/versions/node/v24.21.0/bin/node`), stop pm2's cadence so only one manager owns :8765. Pending David's OK. 58+ days since written. **Top priority in needs-David column.**
+**Three outages:** Sep 30 (~30h), Oct 6, ~Oct 8 (3.5 days down, caught Oct 12 02:41 UTC by David). Pattern: every OpenClaw upgrade kills pm2 silently. Always restore with `setsid nohup pm2 resurrect`. **Better fix (no sudo):** fix ExecStart in `~/.config/systemd/user/cadence-server.service` — change bare `node` to absolute path (`/home2/cleo/.nvm/versions/node/v24.21.0/bin/node`), stop pm2's cadence so only one manager owns :8765. Pending David's OK. 59+ days since written. **Top priority in needs-David column.**
 
 ### Pending David: Items Needing Go-Ahead
 - **Backup flock guard:** Multiple concurrent backup.sh copies per run → index.lock. Fix: `flock -n 9 || exit 0` at top. Explained Oct 1. Awaiting go.
 - **Delivery channel:** `daily-backup` + `cadence-strain-nightly` show `error` (announce → last, no route in 2026.9.x). Fix: explicit `delivery.channel/to` → David's Slack DM. Awaiting approval.
 - **David's WHOOP token (user 206067):** Refresh fails every strain run; cached token works. Likely needs re-login before expiry.
 - **Disk cleanup:** 4.4GB pre-9.6 tarball + ~750MB migration .bak files. Awaiting David OK.
-- **Hannah:** MIT window closed Sep 30. Last contact Dec 6 20:25 UTC — MCAS/TBI paper search; no follow-up since (3 days). Watch for contact.
+- **Hannah:** MIT window closed Sep 30. Last contact Dec 6 20:25 UTC — MCAS/TBI paper search; no follow-up since (4 days). Watch for contact.
 - **Lanie (David's dog, 18y F spayed, ~7 kg):** Dec 2 — stoma infection (IDEXX culture 11/27/26: Neisseria 1+, Pasteurella canis 1+, Bacteroides 1+ pen-resistant, Peptostreptococcus 1+; Rx: gentamicin 0.2% topical). Suspected GI ulcer; PMC7152172 read in full (web_fetch spill file — truncates at ~19.8k chars before treatment section); gave gastroprotectant overview (famotidine, omeprazole, sucralfate, misoprostol; antibiotics controversial unless mucosal compromise). **Dec 4 23:02 UTC:** Rx (Dr. Karen Perry, Rancho San Carlos Pet Clinic) — ferrous sulfate 60 mg iron/5 mL, 1.3 mL PO q24h (~15.6 mg/day, ~2.2 mg/kg). FDB MEDID 245555 confirmed. ⚠️ Iron darkens stool — can mask GI bleeding given suspected ulcer; separate from antacids/PPIs/sucralfate. Not vet advice. Files: `~/java-labs/`.
 ### Hannah Antiviral Letters (drafted 2026-06-10)
 Valacyclovir 1g TID × 3–6 months to Dr. Medley + ND. EBV VCA IgM NEGATIVE (Jun 25); Dr. Medley skeptical. Thread open.
