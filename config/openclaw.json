@@ -1,14 +1,22 @@
 {
   "meta": {
-    "lastTouchedVersion": "2026.9.9",
+    "lastTouchedVersion": "2026.12.13",
     "migrations": {
       "modelPolicyAllowlist": true,
-      "utilityModelSeparation": true
+      "utilityModelSeparation": true,
+      "skillWorkshopPlugin": true,
+      "skillLibraryToolSplit": true,
+      "webhookListeners": {
+        "telegram": [],
+        "msteams": [],
+        "feishu": [],
+        "nextcloud-talk": []
+      }
     }
   },
   "wizard": {
-    "lastRunAt": "2026-10-06T00:08:59.114Z",
-    "lastRunVersion": "2026.9.8",
+    "lastRunAt": "2026-12-17T02:46:58.358Z",
+    "lastRunVersion": "2026.12.13",
     "lastRunCommand": "doctor",
     "lastRunMode": "local"
   },
@@ -38,12 +46,7 @@
         "mode": "cache-ttl",
         "ttl": "1h"
       },
-      "compaction": {
-        "mode": "safeguard"
-      },
-      "heartbeat": {
-        "every": "30m"
-      },
+      "compaction": {},
       "maxConcurrent": 4,
       "subagents": {
         "maxConcurrent": 8
@@ -300,7 +303,8 @@
       "memory-core",
       "acpx",
       "perplexity",
-      "codex"
+      "codex",
+      "skill-workshop"
     ]
   },
   "tools": {
@@ -440,6 +444,9 @@
         "enabled": false
       },
       "xurl": {
+        "enabled": false
+      },
+      "openai-whisper-api": {
         "enabled": false
       }
     },
